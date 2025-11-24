@@ -119,7 +119,9 @@ function App() {
                 <option>--- Select District ---</option>
                 <option>Mumbai</option>
                 <option>Ahmedabad</option>
-                <option>New Delhi</option>
+                <option>New Delhi india
+                
+                </option>
               </select>
             </div>
             <div className="form-group">
@@ -128,6 +130,8 @@ function App() {
                 <option>--- Select Tehsil ---</option>
                 <option>Tehsil 1</option>
                 <option>Tehsil 2</option>
+                <option>Tehsil 3</option>
+                
               </select>
             </div>
           </div>
